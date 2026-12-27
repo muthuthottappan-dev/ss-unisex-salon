@@ -1,0 +1,763 @@
+{
+  "salon": {
+    "name": "SS Unisex Salon",
+    "address": "Aruppukottai Rd, Villapuram, Madurai, Tamil Nadu 625012",
+    "plusCode": "V4X9+4P Villapuram, Tamil Nadu",
+    "whatsappNumber": "919342936371",
+    "displayPhone": "+91 93429 36371",
+    "instagramUrl": "https://www.instagram.com/ss_unisex_salon_7653?gwpx=MTk3cmxlb25weGhkaA==",
+    "instagramHandle": "@ss_unisex_salon_7653",
+    "hours": {
+      "weekdayOpen": "08:00",
+      "sundayOpen": "08:30",
+      "close": "22:00"
+    }
+  },
+  "specialOffer": {
+    "active": true,
+    "label": "Special Offer",
+    "text": "Complimentary O3+ Facial with Any Hair Treatment!"
+  },
+  "stylists": [
+    {
+      "value": "Surya (Men's Hair & Beard Stylist)",
+      "label": "Surya — Men's Hair & Beard Stylist",
+      "defaultFor": "Men"
+    },
+    {
+      "value": "Sangeetha (Women's Hair & Skincare Stylist)",
+      "label": "Sangeetha — Women's Hair & Skincare Stylist",
+      "defaultFor": "Women"
+    },
+    {
+      "value": "Any Available Stylist",
+      "label": "Any Available Stylist (Surya / Sangeetha)",
+      "defaultFor": "Unisex"
+    }
+  ],
+  "categories": [
+    { "id": "all", "label": "All" },
+    { "id": "men-cuts", "label": "Men Hair & Beard", "bookingCategory": "Men" },
+    { "id": "men-treatments", "label": "Men Color & Spa", "bookingCategory": "Men" },
+    { "id": "men-skin", "label": "Men Skin Care", "bookingCategory": "Men" },
+    { "id": "women-hair", "label": "Women Hair", "bookingCategory": "Women" },
+    { "id": "threading-waxing", "label": "Threading & Waxing", "bookingCategory": "Women" },
+    { "id": "facials", "label": "Women Facials", "bookingCategory": "Women" },
+    { "id": "bridal", "label": "Bridal", "bookingCategory": "Women" },
+    { "id": "combos", "label": "Combos", "bookingCategory": "Women" }
+  ],
+  "services": [
+    {
+      "id": "men-haircut-beard",
+      "name": "Haircut & Beard Styling",
+      "filterCategory": "men-cuts",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Services",
+      "duration": "40 min",
+      "price": 200,
+      "badge": "Popular",
+      "active": true,
+      "description": "Complete haircut paired with neat beard shaping and finish styling."
+    },
+    {
+      "id": "men-stylish-fade",
+      "name": "Stylish Fade / Layer Cut",
+      "filterCategory": "men-cuts",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Services",
+      "duration": "40 min",
+      "price": 250,
+      "badge": "Popular",
+      "active": true,
+      "description": "Clean fade or modern layer cut tailored to your face shape."
+    },
+    {
+      "id": "men-kids-haircut",
+      "name": "Kids Haircut",
+      "filterCategory": "men-cuts",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Services",
+      "duration": "20 min",
+      "price": 100,
+      "badge": null,
+      "active": true,
+      "description": "Gentle, neat haircut for kids with comfortable styling."
+    },
+    {
+      "id": "men-clean-shave",
+      "name": "Clean Shave",
+      "filterCategory": "men-cuts",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Services",
+      "duration": "20 min",
+      "price": 100,
+      "badge": null,
+      "active": true,
+      "description": "Smooth traditional clean shave with soothing post-shave finish."
+    },
+    {
+      "id": "men-beard-trim",
+      "name": "Beard Trimming & Styling",
+      "filterCategory": "men-cuts",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Services",
+      "duration": "20 min",
+      "price": 100,
+      "badge": null,
+      "active": true,
+      "description": "Sharp symmetrical beard trim, lineup, and clean styling."
+    },
+    {
+      "id": "men-wash-blowdry",
+      "name": "Hair Wash & Blow Dry Styling",
+      "filterCategory": "men-cuts",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Services",
+      "duration": "30 min",
+      "price": 250,
+      "badge": null,
+      "active": true,
+      "description": "Refreshing shampoo wash followed by styled volume blow dry."
+    },
+    {
+      "id": "men-head-shave",
+      "name": "Head Shave",
+      "filterCategory": "men-cuts",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Services",
+      "duration": "30 min",
+      "price": 500,
+      "badge": null,
+      "active": true,
+      "description": "Clean, hygienic smooth head shave with cooling scalp care."
+    },
+
+    {
+      "id": "men-color-black-brown",
+      "name": "Hair Color Black / Brown",
+      "filterCategory": "men-treatments",
+      "bookingCategory": "Men",
+      "categoryLabel": "Hair Color & Treatments",
+      "duration": "45 min",
+      "price": 300,
+      "badge": null,
+      "active": true,
+      "description": "Natural-looking black or brown shade blending and grey coverage."
+    },
+    {
+      "id": "men-color-basic",
+      "name": "Hair Color Basic",
+      "filterCategory": "men-treatments",
+      "bookingCategory": "Men",
+      "categoryLabel": "Hair Color & Treatments",
+      "duration": "45 min",
+      "price": 350,
+      "badge": null,
+      "active": true,
+      "description": "Even all-over basic hair coloring with clean rinse finish."
+    },
+    {
+      "id": "men-color-loreal-matrix",
+      "name": "Hair Color L'Oreal / Matrix",
+      "filterCategory": "men-treatments",
+      "bookingCategory": "Men",
+      "categoryLabel": "Hair Color & Treatments",
+      "duration": "50 min",
+      "price": 600,
+      "badge": "Popular",
+      "active": true,
+      "description": "Premium L'Oreal or Matrix color formula for rich, long-lasting tone."
+    },
+    {
+      "id": "men-streaks-highlights",
+      "name": "Fashion Streaks / Highlights",
+      "filterCategory": "men-treatments",
+      "bookingCategory": "Men",
+      "categoryLabel": "Hair Color & Treatments",
+      "duration": "60 min",
+      "price": 700,
+      "badge": null,
+      "active": true,
+      "description": "Modern accent streaks or highlights styled to suit your cut."
+    },
+    {
+      "id": "men-keratin-smoothening",
+      "name": "Keratin Hair Smoothening",
+      "filterCategory": "men-treatments",
+      "bookingCategory": "Men",
+      "categoryLabel": "Hair Color & Treatments",
+      "duration": "120 min",
+      "price": 2000,
+      "badge": "Popular",
+      "active": true,
+      "description": "Frizz-free keratin smoothening for sleek, easily manageable hair."
+    },
+    {
+      "id": "men-botox-nanoplastia",
+      "name": "Hair Botox / Nanoplastia",
+      "filterCategory": "men-treatments",
+      "bookingCategory": "Men",
+      "categoryLabel": "Hair Color & Treatments",
+      "duration": "120 min",
+      "price": 2500,
+      "badge": "Signature",
+      "active": true,
+      "description": "Deep repair hair botox or nanoplastia treatment for mirror-smooth shine."
+    },
+    {
+      "id": "men-dandruff-hairfall",
+      "name": "Anti-Dandruff & Hair Fall Treatment",
+      "filterCategory": "men-treatments",
+      "bookingCategory": "Men",
+      "categoryLabel": "Hair Color & Treatments",
+      "duration": "45 min",
+      "price": 600,
+      "badge": null,
+      "active": true,
+      "description": "Targeted scalp cleansing therapy to reduce flakes and strengthen roots."
+    },
+    {
+      "id": "men-oil-head-massage",
+      "name": "Oil Head Massage",
+      "filterCategory": "men-treatments",
+      "bookingCategory": "Men",
+      "categoryLabel": "Hair Color & Treatments",
+      "duration": "30 min",
+      "price": 500,
+      "badge": null,
+      "active": true,
+      "description": "Relaxing warm oil scalp massage to relieve stress and nourish hair."
+    },
+    {
+      "id": "men-head-massage-wash",
+      "name": "Head Massage & Hair Wash",
+      "filterCategory": "men-treatments",
+      "bookingCategory": "Men",
+      "categoryLabel": "Hair Color & Treatments",
+      "duration": "40 min",
+      "price": 600,
+      "badge": null,
+      "active": true,
+      "description": "Soothing head massage followed by a thorough refreshing hair wash."
+    },
+    {
+      "id": "men-nourishing-spa",
+      "name": "Nourishing Hair Spa",
+      "filterCategory": "men-treatments",
+      "bookingCategory": "Men",
+      "categoryLabel": "Hair Color & Treatments",
+      "duration": "45 min",
+      "price": 700,
+      "badge": null,
+      "active": true,
+      "description": "Deep conditioning hair spa treatment restoring softness and natural bounce."
+    },
+
+    {
+      "id": "men-detan-bleach",
+      "name": "De-Tan Facial / Face Bleach De-Tan",
+      "filterCategory": "men-skin",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Skin Care",
+      "duration": "30 min",
+      "price": 250,
+      "badge": null,
+      "active": true,
+      "description": "Quick sun-tan removal brightening treatment for fresh, even-toned skin."
+    },
+    {
+      "id": "men-charcoal-cleanup",
+      "name": "Charcoal Refreshing Cleanup",
+      "filterCategory": "men-skin",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Skin Care",
+      "duration": "35 min",
+      "price": 400,
+      "badge": null,
+      "active": true,
+      "description": "Deep pore detox charcoal cleanup clearing oil, dust, and dullness."
+    },
+    {
+      "id": "men-insta-glow-fruit",
+      "name": "Insta Glow Fruit Facial",
+      "filterCategory": "men-skin",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Skin Care",
+      "duration": "45 min",
+      "price": 600,
+      "badge": null,
+      "active": true,
+      "description": "Revitalizing fruit extract facial for hydrated, healthy everyday glow."
+    },
+    {
+      "id": "men-gold-diamond-facial",
+      "name": "Gold / Diamond Men Facial",
+      "filterCategory": "men-skin",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Skin Care",
+      "duration": "55 min",
+      "price": 800,
+      "badge": "Popular",
+      "active": true,
+      "description": "Polishing gold or diamond facial designed specifically for men's skin."
+    },
+    {
+      "id": "men-o3-glow-facial",
+      "name": "O3 Brightening / Glow Facial",
+      "filterCategory": "men-skin",
+      "bookingCategory": "Men",
+      "categoryLabel": "Men's Skin Care",
+      "duration": "60 min",
+      "price": 1500,
+      "badge": "Signature",
+      "active": true,
+      "description": "Premium O3 brightening glow facial ideal before weddings and events."
+    },
+
+    {
+      "id": "women-haircut-basic",
+      "name": "Hair Cut - Straight / U / V / O",
+      "filterCategory": "women-hair",
+      "bookingCategory": "Women",
+      "categoryLabel": "Hair Care & Styling",
+      "duration": "45 min",
+      "price": 300,
+      "badge": null,
+      "active": true,
+      "description": "Includes hair wash, blow dry, and neat setting."
+    },
+    {
+      "id": "women-haircut-layer",
+      "name": "Layer / Step / Feather Cut",
+      "filterCategory": "women-hair",
+      "bookingCategory": "Women",
+      "categoryLabel": "Hair Care & Styling",
+      "duration": "50 min",
+      "price": 750,
+      "badge": "Popular",
+      "active": true,
+      "description": "Precision face-framing layer, step, or feather cut finished with blow dry."
+    },
+    {
+      "id": "women-kids-haircut",
+      "name": "Kids Hair Cut",
+      "filterCategory": "women-hair",
+      "bookingCategory": "Women",
+      "categoryLabel": "Hair Care & Styling",
+      "duration": "25 min",
+      "price": 150,
+      "badge": null,
+      "active": true,
+      "description": "Gentle kids haircut finished with a soft blow dry."
+    },
+    {
+      "id": "women-wash-blowdry",
+      "name": "Hair Wash & Blow Dry",
+      "filterCategory": "women-hair",
+      "bookingCategory": "Women",
+      "categoryLabel": "Hair Care & Styling",
+      "duration": "35 min",
+      "price": 350,
+      "badge": null,
+      "active": true,
+      "description": "Refreshing salon shampoo wash followed by smooth volume blow dry."
+    },
+    {
+      "id": "women-hair-coloring",
+      "name": "Hair Coloring (Global / Touch up / Streaks)",
+      "filterCategory": "women-hair",
+      "bookingCategory": "Women",
+      "categoryLabel": "Hair Care & Styling",
+      "duration": "60–120 min",
+      "price": 250,
+      "priceSuffix": "per streak",
+      "badge": null,
+      "active": true,
+      "description": "Custom global color, root touch-up, or highlights — priced ₹250 per streak."
+    },
+    {
+      "id": "women-keratin-smoothing",
+      "name": "Keratin / Smoothening / Botox / Nanoplastia",
+      "filterCategory": "women-hair",
+      "bookingCategory": "Women",
+      "categoryLabel": "Hair Care & Styling",
+      "duration": "150 min",
+      "price": 3500,
+      "badge": "Special Offer",
+      "active": true,
+      "description": "Silky, frizz-free hair transformation. Includes complimentary O3+ Facial!"
+    },
+    {
+      "id": "women-hair-spa",
+      "name": "Hair Spa",
+      "filterCategory": "women-hair",
+      "bookingCategory": "Women",
+      "categoryLabel": "Hair Care & Styling",
+      "duration": "45 min",
+      "price": 700,
+      "badge": null,
+      "active": true,
+      "description": "Deep conditioning scalp therapy and nourishment mask for soft, healthy shine."
+    },
+
+    {
+      "id": "women-eyebrows",
+      "name": "Eyebrows Threading",
+      "filterCategory": "threading-waxing",
+      "bookingCategory": "Women",
+      "categoryLabel": "Threading & Waxing",
+      "duration": "10 min",
+      "price": 50,
+      "badge": null,
+      "active": true,
+      "description": "Clean, symmetrical eyebrow shaping tailored to your brow arch."
+    },
+    {
+      "id": "women-upper-lip-chin",
+      "name": "Upper Lip / Chin Threading",
+      "filterCategory": "threading-waxing",
+      "bookingCategory": "Women",
+      "categoryLabel": "Threading & Waxing",
+      "duration": "10 min",
+      "price": 50,
+      "badge": null,
+      "active": true,
+      "description": "Gentle precision threading for smooth upper lip or chin finish."
+    },
+    {
+      "id": "women-full-face-threading",
+      "name": "Full Face Threading",
+      "filterCategory": "threading-waxing",
+      "bookingCategory": "Women",
+      "categoryLabel": "Threading & Waxing",
+      "duration": "25 min",
+      "price": 150,
+      "badge": null,
+      "active": true,
+      "description": "Complete facial hair grooming including brows, upper lip, chin, forehead, and sides."
+    },
+    {
+      "id": "women-wax-half-arm",
+      "name": "Waxing - Half Arm",
+      "filterCategory": "threading-waxing",
+      "bookingCategory": "Women",
+      "categoryLabel": "Threading & Waxing",
+      "duration": "20 min",
+      "price": 200,
+      "badge": null,
+      "active": true,
+      "description": "Hygienic gentle half-arm waxing leaving skin soft and smooth."
+    },
+    {
+      "id": "women-wax-full-arms-underarms",
+      "name": "Waxing - Full Arms & Underarms",
+      "filterCategory": "threading-waxing",
+      "bookingCategory": "Women",
+      "categoryLabel": "Threading & Waxing",
+      "duration": "35 min",
+      "price": 500,
+      "badge": null,
+      "active": true,
+      "description": "Complete full arms and underarms waxing with soothing post-wax care."
+    },
+    {
+      "id": "women-wax-half-legs",
+      "name": "Waxing - Half Legs",
+      "filterCategory": "threading-waxing",
+      "bookingCategory": "Women",
+      "categoryLabel": "Threading & Waxing",
+      "duration": "25 min",
+      "price": 300,
+      "badge": null,
+      "active": true,
+      "description": "Smooth, clean half-legs waxing finished with calming lotion."
+    },
+
+    {
+      "id": "women-detan-face-neck",
+      "name": "Detan (Face & Neck)",
+      "filterCategory": "facials",
+      "bookingCategory": "Women",
+      "categoryLabel": "Facials & Skin Care",
+      "duration": "30 min",
+      "price": 300,
+      "badge": null,
+      "active": true,
+      "description": "Instant sun-tan removal brightening pack for refreshed, even-toned skin."
+    },
+    {
+      "id": "women-herbal-fruit-facial",
+      "name": "Herbal / Fruit Facial",
+      "filterCategory": "facials",
+      "bookingCategory": "Women",
+      "categoryLabel": "Facials & Skin Care",
+      "duration": "45 min",
+      "price": 600,
+      "badge": null,
+      "active": true,
+      "description": "Natural herbal or fruit-extract glow facial for soft, hydrated skin."
+    },
+    {
+      "id": "women-golden-glow-facial",
+      "name": "Golden Glow Facial",
+      "filterCategory": "facials",
+      "bookingCategory": "Women",
+      "categoryLabel": "Facials & Skin Care",
+      "duration": "60 min",
+      "price": 1200,
+      "badge": "Popular",
+      "active": true,
+      "description": "Radiance-boosting golden facial ideal before functions and family events."
+    },
+    {
+      "id": "women-diamond-detan-facial",
+      "name": "Diamond / Detan Facial",
+      "filterCategory": "facials",
+      "bookingCategory": "Women",
+      "categoryLabel": "Facials & Skin Care",
+      "duration": "60 min",
+      "price": 1500,
+      "badge": null,
+      "active": true,
+      "description": "Deep polishing diamond or detan facial to revive dull skin and boost clarity."
+    },
+    {
+      "id": "women-o3-bridals-facial",
+      "name": "O3+ Bridals / Insta Glow Facial",
+      "filterCategory": "facials",
+      "bookingCategory": "Women",
+      "categoryLabel": "Facials & Skin Care",
+      "duration": "60 min",
+      "price": 2000,
+      "badge": "Popular",
+      "active": true,
+      "description": "Premium O3+ bridal radiance treatment for instant luminous skin."
+    },
+    {
+      "id": "women-o3-oxygen-facial",
+      "name": "O3+ Oxygen Facial",
+      "filterCategory": "facials",
+      "bookingCategory": "Women",
+      "categoryLabel": "Facials & Skin Care",
+      "duration": "75 min",
+      "price": 3000,
+      "badge": "Signature",
+      "active": true,
+      "description": "Signature O3+ oxygen infusion facial for deep hydration and long-lasting bridal glow."
+    },
+
+    {
+      "id": "women-saree-draping",
+      "name": "Saree Draping",
+      "filterCategory": "bridal",
+      "bookingCategory": "Women",
+      "categoryLabel": "Bridal & Makeover",
+      "duration": "25 min",
+      "price": 350,
+      "badge": null,
+      "active": true,
+      "description": "Neat, secure traditional or modern saree draping ready for any occasion."
+    },
+    {
+      "id": "women-saree-pre-pleating",
+      "name": "Saree Pre-Pleating",
+      "filterCategory": "bridal",
+      "bookingCategory": "Women",
+      "categoryLabel": "Bridal & Makeover",
+      "duration": "30 min",
+      "price": 250,
+      "badge": null,
+      "active": true,
+      "description": "Crisp box-folded pre-pleating so draping takes minutes on your event morning."
+    },
+    {
+      "id": "women-simple-makeup",
+      "name": "Simple / Guest Makeup",
+      "filterCategory": "bridal",
+      "bookingCategory": "Women",
+      "categoryLabel": "Bridal & Makeover",
+      "duration": "60 min",
+      "price": 1999,
+      "badge": null,
+      "active": true,
+      "description": "Fresh, camera-ready soft glam makeover for receptions, parties, and family guests."
+    },
+    {
+      "id": "women-bridal-makeup",
+      "name": "Bridal Makeup",
+      "filterCategory": "bridal",
+      "bookingCategory": "Women",
+      "categoryLabel": "Bridal & Makeover",
+      "duration": "150 min",
+      "price": 6000,
+      "priceSuffix": "onwards",
+      "badge": "Signature",
+      "active": true,
+      "description": "Complete bridal makeover with pre-bridal care included — starting from ₹6,000."
+    },
+
+    {
+      "id": "combo-1-glow",
+      "name": "Combo 1: Eyebrow + Upper Lip + Fruit Facial",
+      "filterCategory": "combos",
+      "bookingCategory": "Women",
+      "categoryLabel": "Special Combo",
+      "duration": "60 min",
+      "price": 600,
+      "badge": "Combo",
+      "active": true,
+      "description": "Eyebrow threading, upper lip threading, and refreshing Fruit Facial — all at one value price."
+    },
+    {
+      "id": "combo-2-hair",
+      "name": "Combo 2: Hair Cut (U / V) + Hair Wash + Blow Dry",
+      "filterCategory": "combos",
+      "bookingCategory": "Women",
+      "categoryLabel": "Special Combo",
+      "duration": "50 min",
+      "price": 500,
+      "badge": "Best Value",
+      "active": true,
+      "description": "Classic U or V Hair Cut paired with salon Hair Wash & smooth Blow Dry."
+    },
+    {
+      "id": "combo-3-smooth",
+      "name": "Combo 3: Waxing + Eyebrow + Detan",
+      "filterCategory": "combos",
+      "bookingCategory": "Women",
+      "categoryLabel": "Special Combo",
+      "duration": "60 min",
+      "price": 550,
+      "badge": "Combo",
+      "active": true,
+      "description": "Essential grooming trio: waxing, eyebrow threading, and brightening Detan."
+    }
+  ],
+  "reviews": {
+    "rating": 5.0,
+    "totalReviews": 16,
+    "googleMapsUrl": "https://www.google.com/maps/place/SS+unisex+salon/data=!4m7!3m6!1s0x3b00c541f21d8225:0xa978a31fb091f5fc!8m2!3d9.8978608!4d78.1192509!16s%2Fg%2F11zxhjwzc2!19sChIJJYId8kHFADsR_PWRsB-jeKk?authuser=0&hl=en",
+    "liveFeedUrl": "",
+    "items": [
+      {
+        "author": "Muthu",
+        "initials": "M",
+        "rating": 5,
+        "tag": "Featured • Google",
+        "subtitle": "Google Review • Haircut & Beard",
+        "meta": "Not busy • 30–60 min • Pristine",
+        "dateLabel": "3 weeks ago",
+        "featured": true,
+        "text": "A special mention to Surya, who is a true master at hairstyling. He suggested the best haircut and beard style to suit my face shape, and also recommended some great skincare products that have been really useful."
+      },
+      {
+        "author": "Dhanraj",
+        "initials": "D",
+        "rating": 5,
+        "tag": "Haircut",
+        "subtitle": "Google Review",
+        "dateLabel": "4 weeks ago",
+        "featured": false,
+        "text": "One of the best salon experiences! Excellent customer service, skilled professionals, and a very friendly atmosphere. Great attention to detail and good value for money."
+      },
+      {
+        "author": "Kaviya",
+        "initials": "K",
+        "rating": 5,
+        "tag": "Smoothing",
+        "subtitle": "Google Review • Smoothing",
+        "dateLabel": "3 weeks ago",
+        "featured": false,
+        "text": "The ambience was so peaceful, clean and relaxing. The staff were very friendly, professional and welcoming. Everything was well maintained — definitely visiting again."
+      },
+      {
+        "author": "Suriya",
+        "initials": "S",
+        "rating": 5,
+        "tag": "Clean & Calm",
+        "subtitle": "Google Review",
+        "dateLabel": "3 weeks ago",
+        "featured": false,
+        "text": "The staff were friendly, professional, and attentive. The salon was clean and well-maintained, and the overall atmosphere was very comfortable. Highly recommended!"
+      },
+      {
+        "author": "abu s",
+        "initials": "A",
+        "rating": 5,
+        "tag": "Precision Cut",
+        "subtitle": "Google Review",
+        "dateLabel": "3 weeks ago",
+        "featured": false,
+        "text": "The stylist makes you feel completely comfortable right away and cuts your hair precisely to your preferred style. Great attention to detail."
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "id": "skin-fade",
+      "category": "hair",
+      "tag": "Men • Hair",
+      "title": "Stylish Fade / Layer Cut",
+      "desc": "Precision taper fade or layer cut at ₹250 — tailored by Surya to your face shape.",
+      "serviceId": "men-stylish-fade",
+      "theme": "teal",
+      "icon": "scissors",
+      "image": ""
+    },
+    {
+      "id": "layer-cut",
+      "category": "hair",
+      "tag": "Women • Hair",
+      "title": "Layer / Step / Feather Cut",
+      "desc": "Face-framing volume cuts with blow dry — ₹750 by Sangeetha.",
+      "serviceId": "women-haircut-layer",
+      "theme": "copper",
+      "icon": "sparkle",
+      "image": ""
+    },
+    {
+      "id": "smoothing",
+      "category": "hair",
+      "tag": "Women • Treatment",
+      "title": "Keratin / Smoothening / Botox",
+      "desc": "Frizz-free Nanoplastia & smoothing at ₹3,500 — includes complimentary O3+ Facial!",
+      "serviceId": "women-keratin-smoothing",
+      "theme": "plum",
+      "icon": "wave",
+      "image": ""
+    },
+    {
+      "id": "haircut-beard",
+      "category": "grooming",
+      "tag": "Men • Grooming",
+      "title": "Haircut & Beard Styling",
+      "desc": "Full haircut & sharp beard combo at ₹200 — or beard trim & clean shave at ₹100.",
+      "serviceId": "men-haircut-beard",
+      "theme": "espresso",
+      "icon": "razor",
+      "image": ""
+    },
+    {
+      "id": "o3-facial",
+      "category": "spa",
+      "tag": "Women • Skin Care",
+      "title": "O3+ Oxygen & Bridal Facials",
+      "desc": "Luminous Insta Glow (₹2,000) & Oxygen Facial (₹3,000) by Sangeetha.",
+      "serviceId": "women-o3-oxygen-facial",
+      "theme": "amber",
+      "icon": "lotus",
+      "image": ""
+    },
+    {
+      "id": "bridal-makeup",
+      "category": "spa",
+      "tag": "Women • Bridal",
+      "title": "Bridal Makeup & Draping",
+      "desc": "Pre-bridal care included (₹6,000 onwards), guest makeup, saree draping & pre-pleating.",
+      "serviceId": "women-bridal-makeup",
+      "theme": "rose",
+      "icon": "crown",
+      "image": ""
+    }
+  ]
+}
