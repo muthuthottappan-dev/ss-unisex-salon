@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SS Unisex Salon | Hair, Grooming &amp; Skincare — Villapuram, Madurai</title>
+  <meta
+    name="description"
+    content="SS Unisex Salon on Aruppukottai Road, Villapuram, Madurai (5.0★ on Google). Intimate 2-stylist unisex salon with Surya (Men) & Sangeetha (Women). Mon–Sat 8:00 AM–10:00 PM, Sun 8:30 AM–10:00 PM."
+  />
+  <meta name="theme-color" content="#0a3b3b" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="SS Unisex Salon — Villapuram, Madurai" />
+  <meta
+    property="og:description"
+    content="5.0★ rated 2-stylist unisex salon in Villapuram, Madurai offering haircuts, beard styling, smoothing treatments, and facials. Book instantly via WhatsApp."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo.jpg" />
+
+  <!-- Official Site Logo Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="apple-touch-icon" href="assets/logo.jpg" />
+
+  <!-- Google Fonts: Playfair Display + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            silk: '#faf6f0',
+            sand: '#f2eae0',
+            blush: '#f5e8de',
+            tealbrand: {
+              deep: '#072b2b',
+              DEFAULT: '#0d4746',
+              soft: '#166360',
+            },
+            copper: {
+              DEFAULT: '#c98548',
+              light: '#e8b982',
+              dark: '#9f612d',
+            },
+            plum: '#4f2437',
+            ink: '#1d2727',
+            inkmuted: '#5e6a69',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css?v=8" />
+</head>
+<body class="bg-silk text-ink font-sans antialiased selection:bg-copper/25 selection:text-tealbrand-deep overflow-x-hidden">
+
+  <!-- ==================== STICKY GLASS NAVBAR ==================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-200">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="group flex items-center gap-2.5 sm:gap-3 focus:outline-none min-w-0">
+          <span class="brand-logo-wrap relative flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full overflow-hidden shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <img src="assets/logo.jpg" alt="SS Unisex Salon logo" class="w-full h-full object-cover scale-[1.04]" />
+          </span>
+          <span class="flex flex-col leading-none min-w-0">
+            <span class="brand-title font-serif text-base sm:text-xl font-semibold tracking-wide truncate transition-colors">
+              SS Unisex Salon
+            </span>
+            <span class="brand-sub text-[9px] sm:text-[10px] uppercase tracking-[0.22em] sm:tracking-[0.26em] mt-1 truncate transition-colors">
+              Villapuram &bull; Madurai
+            </span>
+          </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-8 shrink-0">
+          <a href="#services" class="nav-link text-sm font-medium whitespace-nowrap transition-colors">Services</a>
+          <a href="#gallery" class="nav-link text-sm font-medium whitespace-nowrap transition-colors">Lookbook</a>
+          <a href="#reviews" class="nav-link text-sm font-medium whitespace-nowrap transition-colors">Reviews</a>
+          <a href="#location" class="nav-link text-sm font-medium whitespace-nowrap transition-colors">Location</a>
+          <a
+            href="#booking"
+            class="btn-copper inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold tracking-wide whitespace-nowrap shrink-0"
+          >
+            <span>Book Now</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+        </nav>
+
+        <!-- Mobile / Tablet Menu Toggle -->
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full shrink-0 transition-colors focus:outline-none"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span class="hamburger-icon" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile / Tablet Drawer -->
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-tealbrand/10 bg-silk/95 backdrop-blur-2xl shadow-xl">
+      <div class="px-6 py-6 space-y-2">
+        <a href="#services" class="mobile-nav-link block py-3 text-base font-medium text-ink hover:text-copper border-b border-tealbrand/10 transition-colors">Services &amp; Pricing</a>
+        <a href="#gallery" class="mobile-nav-link block py-3 text-base font-medium text-ink hover:text-copper border-b border-tealbrand/10 transition-colors">Signature Lookbook</a>
+        <a href="#reviews" class="mobile-nav-link block py-3 text-base font-medium text-ink hover:text-copper border-b border-tealbrand/10 transition-colors">Google Reviews</a>
+        <a href="#location" class="mobile-nav-link block py-3 text-base font-medium text-ink hover:text-copper border-b border-tealbrand/10 transition-colors">Location &amp; Hours</a>
+
+        <div class="pt-4 flex flex-col gap-3">
+          <a href="#booking" class="mobile-nav-link btn-copper w-full text-center py-3.5 rounded-full text-sm font-semibold tracking-wide">
+            Book Appointment
+          </a>
+          <a
+            href="https://wa.me/919342936371?text=Hi%20SS%20Unisex%20Salon%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2 py-3 rounded-full border border-tealbrand/20 text-sm font-medium text-tealbrand hover:border-copper hover:text-copper-dark transition-colors"
+          >
+            WhatsApp: +91 93429 36371
+          </a>
+          <p class="text-center text-xs text-inkmuted pt-1">Mon&ndash;Sat: 8:00 AM &ndash; 10:00 PM &bull; Sun: 8:30 AM &ndash; 10:00 PM</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION (LAYERED PARALLAX, ZERO AI IMAGES) ==================== -->
+    <section id="home" class="hero-mesh relative min-h-[100svh] flex flex-col justify-between overflow-hidden text-silk">
+      <!-- Layered GPU Parallax Background Shapes (no images, iOS-safe) -->
+      <div class="parallax-stage absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <div class="parallax-layer hero-orb hero-orb-1" data-parallax-speed="0.22"></div>
+        <div class="parallax-layer hero-orb hero-orb-2" data-parallax-speed="-0.18"></div>
+        <div class="parallax-layer hero-orb hero-orb-3" data-parallax-speed="0.14"></div>
+        <!-- Subtle architectural salon mirror arches -->
+        <svg class="parallax-layer hero-arches hidden sm:block" data-parallax-speed="0.12" viewBox="0 0 700 700" fill="none">
+          <path d="M160 700V270C160 159.543 249.543 70 360 70C470.457 70 560 159.543 560 270V700" stroke="url(#archGrad1)" stroke-width="1.2"/>
+          <path d="M220 700V295C220 206.634 291.634 135 380 135C468.366 135 540 206.634 540 295V700" stroke="url(#archGrad2)" stroke-width="1"/>
+          <path d="M280 700V320C280 253.726 333.726 200 400 200C466.274 200 520 253.726 520 320V700" stroke="rgba(232,185,130,0.22)" stroke-width="1"/>
+          <defs>
+            <linearGradient id="archGrad1" x1="360" y1="70" x2="360" y2="700" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#e8b982" stop-opacity="0.42"/>
+              <stop offset="1" stop-color="#e8b982" stop-opacity="0.02"/>
+            </linearGradient>
+            <linearGradient id="archGrad2" x1="380" y1="135" x2="380" y2="700" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#ffffff" stop-opacity="0.28"/>
+              <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <!-- Oversized subtle watermark -->
+        <div class="parallax-layer hero-watermark font-serif italic" data-parallax-speed="-0.15">SS</div>
+      </div>
+
+      <!-- Navbar spacer -->
+      <div class="h-24 shrink-0"></div>
+
+      <!-- Hero Content Split: Headline Left + 2-Stylist Meet Cards Right -->
+      <div class="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 lg:px-10 py-10 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Editorial Intro -->
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full hero-chip mb-7 hero-stagger">
+              <span class="w-1.5 h-1.5 rounded-full bg-copper-light animate-pulse"></span>
+              <span class="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-copper-light font-medium">
+                Villapuram, Madurai &bull; 5.0&#9733; on Google &bull; 2-Stylist Salon
+              </span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-[4.35rem] font-medium leading-[1.07] tracking-tight text-silk hero-stagger">
+              Style. Care.<br />
+              <span class="italic text-copper-gradient font-normal">Confidence.</span>
+            </h1>
+
+            <p class="mt-6 text-base sm:text-lg text-silk/80 leading-relaxed max-w-xl font-light hero-stagger">
+              A warm, spotless 2-stylist unisex salon on Aruppukottai Road &mdash; dedicated one-on-one grooming for Men with <strong class="text-copper-light font-medium">Surya</strong> and Hair, Smoothing &amp; Skincare for Women with <strong class="text-copper-light font-medium">Sangeetha</strong>.
+            </p>
+
+            <div class="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 hero-stagger">
+              <a
+                href="#booking"
+                class="btn-copper inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full text-sm font-semibold tracking-wide"
+              >
+                <span>Book Appointment</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+              <a
+                href="#services"
+                class="btn-hero-glass inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full text-sm font-medium tracking-wide"
+              >
+                <span>Explore Services</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Authentic 2-Stylist Cards -->
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4 hero-stagger">
+            <!-- Stylist 1: Surya -->
+            <div class="stylist-hero-card rounded-3xl p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-4">
+                  <span class="w-14 h-14 rounded-2xl bg-gradient-to-br from-copper-light to-copper text-tealbrand-deep font-serif text-2xl font-semibold flex items-center justify-center shadow-lg shrink-0">
+                    S
+                  </span>
+                  <div>
+                    <span class="text-[10px] uppercase tracking-[0.22em] text-copper-light font-semibold">Men&rsquo;s Stylist</span>
+                    <h2 class="font-serif text-2xl text-silk font-medium leading-tight mt-0.5">Surya</h2>
+                    <p class="text-xs text-silk/75 mt-0.5">Haircuts, Skin Fades &amp; Beard Sculpting</p>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4 pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+                <span class="text-[11px] text-silk/70">&#9733; Praised on Google Reviews</span>
+                <button
+                  type="button"
+                  class="quick-stylist-btn text-xs font-semibold text-copper-light hover:text-silk inline-flex items-center gap-1 transition-colors cursor-pointer"
+                  data-quick-category="Men"
+                  data-quick-stylist="Surya (Men's Hair & Beard Stylist)"
+                >
+                  Book Men &rarr;
+                </button>
+              </div>
+            </div>
+
+            <!-- Stylist 2: Sangeetha -->
+            <div class="stylist-hero-card rounded-3xl p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-4">
+                  <span class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#f2c4b3] to-[#b85a6f] text-white font-serif text-2xl font-semibold flex items-center justify-center shadow-lg shrink-0">
+                    Sa
+                  </span>
+                  <div>
+                    <span class="text-[10px] uppercase tracking-[0.22em] text-[#f5c7b8] font-semibold">Women&rsquo;s Stylist</span>
+                    <h2 class="font-serif text-2xl text-silk font-medium leading-tight mt-0.5">Sangeetha</h2>
+                    <p class="text-xs text-silk/75 mt-0.5">Hair Styling, Smoothing, Bridal &amp; Skincare</p>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-4 pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+                <span class="text-[11px] text-silk/70">&#10022; Dedicated One-on-One Care</span>
+                <button
+                  type="button"
+                  class="quick-stylist-btn text-xs font-semibold text-[#f5c7b8] hover:text-silk inline-flex items-center gap-1 transition-colors cursor-pointer"
+                  data-quick-category="Women"
+                  data-quick-stylist="Sangeetha (Women's Hair & Skincare Stylist)"
+                >
+                  Book Women &rarr;
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Bottom Editorial Bar -->
+      <div class="relative z-10 border-t border-white/12 bg-tealbrand-deep/45 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 pr-20 sm:pr-24 lg:pr-28 py-4 sm:py-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 sm:gap-4 text-xs sm:text-sm">
+          <div class="flex flex-wrap items-center gap-x-8 gap-y-2 text-silk/85">
+            <div class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-copper-light shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
+              </svg>
+              <span>Mon&ndash;Sat <strong class="text-silk font-semibold">8:00 AM &ndash; 10:00 PM</strong> &bull; Sun <strong class="text-silk font-semibold">8:30 AM &ndash; 10:00 PM</strong></span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-copper-light shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <span>Aruppukottai Rd, Villapuram, Madurai</span>
+            </div>
+          </div>
+
+          <a href="#services" class="hidden sm:inline-flex items-center gap-2 text-xs uppercase tracking-[0.22em] text-copper-light hover:text-silk transition-colors">
+            <span>Scroll</span>
+            <svg class="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES & PRICING SECTION ==================== -->
+    <section id="services" class="relative py-16 sm:py-24 lg:py-28 bg-silk overflow-hidden">
+      <div class="absolute -top-24 right-0 w-[34rem] h-[34rem] rounded-full bg-copper/10 blur-[110px] pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute bottom-0 -left-20 w-[28rem] h-[28rem] rounded-full bg-tealbrand/8 blur-[110px] pointer-events-none" aria-hidden="true"></div>
+
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col gap-7 mb-10 reveal">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+            <div class="max-w-2xl">
+              <p class="section-eyebrow">Service Menu</p>
+              <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tealbrand-deep mt-3 leading-tight">
+                Curated Services &amp; <span class="italic text-copper font-normal">Pricing</span>
+              </h2>
+              <p class="text-inkmuted mt-4 text-sm sm:text-base leading-relaxed">
+                Every Men&rsquo;s service pairs with <strong class="text-tealbrand">Surya</strong> and every Women&rsquo;s service with <strong class="text-tealbrand">Sangeetha</strong>. Tap &ldquo;Book This&rdquo; to pre-fill your WhatsApp request.
+              </p>
+            </div>
+
+            <!-- Tier 1: Audience Switcher (Clean single-row segmented control) -->
+            <div id="audienceTabs" class="inline-flex items-center gap-1 p-1 sm:p-1.5 rounded-2xl bg-white/90 border border-tealbrand/12 shadow-sm self-start shrink-0 max-w-full" role="tablist" aria-label="Filter by Men or Women">
+              <button type="button" role="tab" aria-selected="true" data-audience="all" class="audience-tab active px-3 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-semibold whitespace-nowrap transition-all">All</button>
+              <button type="button" role="tab" aria-selected="false" data-audience="Men" class="audience-tab px-3 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-semibold whitespace-nowrap transition-all">Men &bull; Surya</button>
+              <button type="button" role="tab" aria-selected="false" data-audience="Women" class="audience-tab px-3 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-semibold whitespace-nowrap transition-all">Women &bull; Sangeetha</button>
+            </div>
+          </div>
+
+          <!-- Tier 2: Individual Category Filter Chips (Horizontal swipe on mobile, clean wrap on desktop) -->
+          <div
+            role="tablist"
+            aria-label="Service categories"
+            class="flex flex-nowrap overflow-x-auto no-scrollbar sm:flex-wrap sm:overflow-visible items-center gap-2 sm:gap-2.5 -mx-5 px-5 sm:mx-0 sm:px-0 pb-1"
+            id="serviceTabs"
+          >
+            <button type="button" role="tab" aria-selected="true" data-filter="all" class="service-tab active px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition-all duration-200">All</button>
+          </div>
+        </div>
+
+        <!-- Special Offer Ribbon (populated dynamically from catalog.json) -->
+        <div id="specialOfferBanner" class="hidden mb-10 rounded-2xl p-4 sm:px-6 bg-gradient-to-r from-tealbrand-deep via-tealbrand to-plum text-silk border border-copper-light/40 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left reveal is-visible">
+          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
+            <span id="specialOfferLabel" class="text-[10px] uppercase tracking-[0.22em] px-3 py-1 rounded-full bg-copper-light text-tealbrand-deep font-bold">Special Offer</span>
+            <p id="specialOfferText" class="font-serif text-base sm:text-lg text-silk font-medium"></p>
+          </div>
+          <a href="#booking" class="text-xs font-semibold uppercase tracking-[0.16em] text-copper-light hover:text-silk whitespace-nowrap transition-colors">
+            Claim Now &rarr;
+          </a>
+        </div>
+
+        <div class="flex items-center justify-between border-b border-tealbrand/12 pb-4 mb-8 text-xs uppercase tracking-[0.2em] text-inkmuted reveal">
+          <span id="serviceCountLabel">Loading menu...</span>
+          <span class="hidden sm:inline text-copper-dark font-medium">All prices inclusive &bull; INR (&#8377;)</span>
+        </div>
+
+        <!-- Service Cards Grid (Populated by jQuery from catalog.json) -->
+        <div id="servicesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6"></div>
+
+        <!-- Expand / Collapse button when viewing "All" (keeps page compact on mobile & desktop) -->
+        <div id="servicesToggleWrap" class="hidden mt-10 text-center">
+          <button type="button" id="toggleAllServicesBtn" class="btn-outline-teal inline-flex items-center gap-2 px-7 py-3 rounded-full text-xs sm:text-sm font-semibold cursor-pointer">
+            <span id="toggleAllServicesLabel">Show All Services</span>
+          </button>
+        </div>
+
+        <p class="mt-10 text-center text-xs text-inkmuted reveal">
+          * Prices may vary slightly depending on hair length, density, or custom bridal requirements. Final quotes confirmed during consultation.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== MID-PAGE PARALLAX DIVIDER BANNER ==================== -->
+    <section class="banner-mesh relative py-20 sm:py-32 overflow-hidden text-silk" aria-label="Brand philosophy">
+      <div class="parallax-stage absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <div class="parallax-layer banner-orb banner-orb-1" data-parallax-speed="0.22"></div>
+        <div class="parallax-layer banner-orb banner-orb-2" data-parallax-speed="-0.2"></div>
+        <div class="parallax-layer banner-marquee font-serif italic" data-parallax-speed="0.14">
+          STYLE &bull; CARE &bull; CONFIDENCE &bull; STYLE &bull; CARE &bull; CONFIDENCE
+        </div>
+      </div>
+
+      <div class="relative z-10 max-w-4xl mx-auto px-5 sm:px-8 text-center reveal">
+        <div class="inline-flex items-center gap-3 mb-6">
+          <span class="w-10 h-px bg-copper-light/70"></span>
+          <span class="text-xs uppercase tracking-[0.28em] text-copper-light font-semibold">The SS Philosophy</span>
+          <span class="w-10 h-px bg-copper-light/70"></span>
+        </div>
+
+        <blockquote class="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium italic text-silk leading-[1.15]">
+          &ldquo;Style Tailored to <span class="text-copper-gradient not-italic font-normal">You</span>&rdquo;
+        </blockquote>
+
+        <p class="mt-6 text-base sm:text-lg text-silk/80 max-w-2xl mx-auto leading-relaxed font-light">
+          A small, welcoming 2-stylist studio led by <strong class="text-copper-light font-medium">Surya</strong> and <strong class="text-copper-light font-medium">Sangeetha</strong> &mdash; clean tools, authentic products, and dedicated personal care where nothing ever feels rushed.
+        </p>
+
+        <div class="mt-12 grid grid-cols-3 gap-2 sm:gap-8 max-w-xl mx-auto pt-8 border-t border-white/15">
+          <div class="px-1">
+            <p class="font-serif text-xl sm:text-3xl text-copper-light">5.0&#9733;</p>
+            <p class="text-[10px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.18em] text-silk/75 mt-1 leading-snug">16 Google Reviews</p>
+          </div>
+          <div class="border-x border-white/15 px-1">
+            <p class="font-serif text-xl sm:text-3xl text-copper-light">2 Stylists</p>
+            <p class="text-[10px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.18em] text-silk/75 mt-1 leading-snug">Surya &amp; Sangeetha</p>
+          </div>
+          <div class="px-1">
+            <p class="font-serif text-xl sm:text-3xl text-copper-light">10 PM</p>
+            <p class="text-[10px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.18em] text-silk/75 mt-1 leading-snug">Open Daily</p>
+          </div>
+        </div>
+
+        <div class="mt-10">
+          <a href="#booking" class="btn-copper inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm font-semibold tracking-wide">
+            <span>Reserve Your Chair</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SIGNATURE LOOKBOOK / SPECIALTIES (NO AI IMAGES) ==================== -->
+    <section id="gallery" class="relative py-16 sm:py-24 lg:py-28 bg-sand">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 sm:mb-12 reveal">
+          <div class="max-w-2xl">
+            <p class="section-eyebrow">Signature Lookbook</p>
+            <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tealbrand-deep mt-3 leading-tight">
+              Crafted <span class="italic text-copper font-normal">Specialties</span>
+            </h2>
+            <p class="text-inkmuted mt-4 text-sm sm:text-base leading-relaxed">
+              Explore our most-requested looks and treatments. Tap any card to preview details and book directly on WhatsApp.
+            </p>
+          </div>
+
+          <div class="flex flex-nowrap overflow-x-auto no-scrollbar sm:flex-wrap gap-2 self-start lg:self-end max-w-full" id="galleryTabs">
+            <button type="button" data-gfilter="all" class="gallery-tab active px-4 py-2 rounded-full text-xs font-medium whitespace-nowrap transition-all">All</button>
+            <button type="button" data-gfilter="hair" class="gallery-tab px-4 py-2 rounded-full text-xs font-medium whitespace-nowrap transition-all">Hair &amp; Styling</button>
+            <button type="button" data-gfilter="grooming" class="gallery-tab px-4 py-2 rounded-full text-xs font-medium whitespace-nowrap transition-all">Grooming</button>
+            <button type="button" data-gfilter="spa" class="gallery-tab px-4 py-2 rounded-full text-xs font-medium whitespace-nowrap transition-all">Spa &amp; Bridal</button>
+          </div>
+        </div>
+
+        <p class="sm:hidden text-[11px] uppercase tracking-[0.18em] text-copper-dark font-semibold mb-3">Swipe to explore &rarr;</p>
+
+        <!-- Horizontal snap carousel on mobile, 2/3-col grid on tablet/desktop -->
+        <div id="galleryGrid" class="flex overflow-x-auto snap-x snap-mandatory gap-4 -mx-5 px-5 pb-3 no-scrollbar sm:mx-0 sm:px-0 sm:pb-0 sm:overflow-visible sm:grid sm:grid-cols-2 lg:grid-cols-3 sm:gap-6"></div>
+
+        <div class="mt-10 text-center reveal">
+          <a
+            href="https://www.instagram.com/ss_unisex_salon_7653?gwpx=MTk3cmxlb25weGhkaA=="
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-outline-teal inline-flex items-center gap-2.5 px-6 py-3 rounded-full text-xs sm:text-sm font-semibold"
+          >
+            <svg class="w-4 h-4 text-copper-dark" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            <span>See Real Photos &amp; Reels on @ss_unisex_salon_7653 &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== APPOINTMENT BOOKING SECTION ==================== -->
+    <section id="booking" class="relative py-16 sm:py-24 lg:py-28 bg-silk overflow-hidden">
+      <div class="absolute -bottom-28 -left-24 w-[34rem] h-[34rem] rounded-full bg-tealbrand/8 blur-[120px] pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute top-16 -right-24 w-[28rem] h-[28rem] rounded-full bg-copper/12 blur-[120px] pointer-events-none" aria-hidden="true"></div>
+
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+          <!-- Left Info & Live Selection Column -->
+          <div class="lg:col-span-5 reveal">
+            <p class="section-eyebrow">Reservations</p>
+            <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tealbrand-deep mt-3 leading-tight">
+              Book Your <span class="italic text-copper font-normal">Appointment</span>
+            </h2>
+            <p class="text-inkmuted mt-4 text-base leading-relaxed">
+              Because we&rsquo;re a cozy 2-stylist salon, reserving via WhatsApp ensures zero waiting and dedicated one-on-one time with <strong class="text-tealbrand">Surya</strong> (Men) or <strong class="text-tealbrand">Sangeetha</strong> (Women).
+            </p>
+
+            <div class="mt-8 space-y-4">
+              <div class="flex items-start gap-4">
+                <span class="w-8 h-8 rounded-full bg-tealbrand text-copper-light text-xs font-semibold flex items-center justify-center shrink-0 mt-0.5 shadow-sm">01</span>
+                <div>
+                  <h3 class="text-sm font-semibold text-tealbrand-deep">Pick Category, Service &amp; Slot</h3>
+                  <p class="text-xs text-inkmuted mt-0.5 leading-relaxed">Choose a treatment, date, and convenient time slot with Surya or Sangeetha.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="w-8 h-8 rounded-full bg-tealbrand text-copper-light text-xs font-semibold flex items-center justify-center shrink-0 mt-0.5 shadow-sm">02</span>
+                <div>
+                  <h3 class="text-sm font-semibold text-tealbrand-deep">Instant WhatsApp Request</h3>
+                  <p class="text-xs text-inkmuted mt-0.5 leading-relaxed">A formatted message sends your booking straight to SS Unisex Salon &mdash; zero payment needed now.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="w-8 h-8 rounded-full bg-tealbrand text-copper-light text-xs font-semibold flex items-center justify-center shrink-0 mt-0.5 shadow-sm">03</span>
+                <div>
+                  <h3 class="text-sm font-semibold text-tealbrand-deep">Walk In &amp; Relax</h3>
+                  <p class="text-xs text-inkmuted mt-0.5 leading-relaxed">Mon&ndash;Sat from 8:00 AM, Sunday from 8:30 AM, open daily until 10:00 PM.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Selection Preview Card (Deep Peacock Teal accent) -->
+            <div class="mt-10 rounded-3xl p-6 bg-gradient-to-br from-tealbrand-deep via-tealbrand to-tealbrand-soft text-silk shadow-xl border border-copper/30">
+              <div class="flex items-center justify-between border-b border-white/15 pb-3 mb-4">
+                <span class="text-xs uppercase tracking-[0.22em] text-copper-light font-semibold">Your Selection</span>
+                <span id="liveSummaryBadge" class="text-[11px] px-2.5 py-0.5 rounded-full bg-white/12 text-copper-light border border-copper-light/35">In progress</span>
+              </div>
+              <div class="space-y-3 text-sm">
+                <div class="flex justify-between gap-4">
+                  <span class="text-silk/70">Service</span>
+                  <span id="liveServiceName" class="text-silk font-medium text-right">Select a service</span>
+                </div>
+                <div class="flex justify-between gap-4">
+                  <span class="text-silk/70">Duration &amp; Price</span>
+                  <span id="liveServiceMeta" class="text-copper-light font-semibold text-right">&mdash;</span>
+                </div>
+                <div class="flex justify-between gap-4">
+                  <span class="text-silk/70">Date &amp; Time</span>
+                  <span id="liveDateTime" class="text-silk/90 text-right">Not selected yet</span>
+                </div>
+                <div class="flex justify-between gap-4">
+                  <span class="text-silk/70">Stylist</span>
+                  <span id="liveStylist" class="text-copper-light font-medium text-right">Surya</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Booking Form Card -->
+          <div class="lg:col-span-7 reveal reveal-delay-1">
+            <form id="bookingForm" novalidate class="light-glass-panel rounded-3xl p-5 sm:p-8 lg:p-9 transition-shadow duration-500">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="customerName" class="form-label">Full Name <span class="text-copper">*</span></label>
+                  <input
+                    id="customerName"
+                    name="customerName"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="e.g. Karthik Sundar"
+                    class="form-input"
+                    required
+                  />
+                  <p class="field-error" data-error-for="customerName"></p>
+                </div>
+
+                <div>
+                  <label for="customerPhone" class="form-label">Phone / WhatsApp <span class="text-copper">*</span></label>
+                  <input
+                    id="customerPhone"
+                    name="customerPhone"
+                    type="tel"
+                    autocomplete="tel"
+                    inputmode="tel"
+                    placeholder="e.g. 98765 43210"
+                    class="form-input"
+                    required
+                  />
+                  <p class="field-error" data-error-for="customerPhone"></p>
+                </div>
+
+                <div>
+                  <label for="bookingCategory" class="form-label">Category <span class="text-copper">*</span></label>
+                  <select id="bookingCategory" name="bookingCategory" class="form-input form-select appearance-none" required>
+                    <option value="Men">Men</option>
+                    <option value="Women">Women</option>
+                    <option value="Unisex">Unisex (Grooming &amp; Spa)</option>
+                  </select>
+                  <p class="field-error" data-error-for="bookingCategory"></p>
+                </div>
+
+                <div>
+                  <label for="bookingService" class="form-label">Service <span class="text-copper">*</span></label>
+                  <select id="bookingService" name="bookingService" class="form-input form-select appearance-none" required>
+                    <option value="">Choose a service...</option>
+                  </select>
+                  <p class="field-error" data-error-for="bookingService"></p>
+                </div>
+
+                <div>
+                  <label for="bookingDate" class="form-label">Preferred Date <span class="text-copper">*</span></label>
+                  <input
+                    id="bookingDate"
+                    name="bookingDate"
+                    type="date"
+                    class="form-input"
+                    required
+                  />
+                  <p class="field-error" data-error-for="bookingDate"></p>
+                </div>
+
+                <div>
+                  <label for="bookingStylist" class="form-label">Stylist <span class="text-inkmuted text-xs font-normal">(Optional)</span></label>
+                  <select id="bookingStylist" name="bookingStylist" class="form-input form-select appearance-none">
+                    <option value="Surya (Men's Hair & Beard Stylist)">Surya &mdash; Men&rsquo;s Hair &amp; Beard Stylist</option>
+                    <option value="Sangeetha (Women's Hair & Skincare Stylist)">Sangeetha &mdash; Women&rsquo;s Hair &amp; Skincare Stylist</option>
+                    <option value="Any Available Stylist">Any Available Stylist (Surya / Sangeetha)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="mt-6">
+                <div class="flex items-center justify-between mb-2.5">
+                  <label class="form-label mb-0">Preferred Time Slot <span class="text-copper">*</span></label>
+                  <span id="slotHint" class="text-[11px] text-inkmuted">Mon&ndash;Sat 8 AM &bull; Sun 8:30 AM &ndash; 10 PM</span>
+                </div>
+                <input type="hidden" id="bookingTime" name="bookingTime" value="" />
+                <div id="timeSlotsGrid" class="grid grid-cols-2 min-[380px]:grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-2 sm:gap-2.5" role="radiogroup" aria-label="Preferred time slots"></div>
+                <p class="field-error mt-1.5" data-error-for="bookingTime"></p>
+              </div>
+
+              <div class="mt-6">
+                <label for="bookingNotes" class="form-label">Special Notes or Requests <span class="text-inkmuted text-xs font-normal">(Optional)</span></label>
+                <textarea
+                  id="bookingNotes"
+                  name="bookingNotes"
+                  rows="3"
+                  placeholder="Share reference styles, skin sensitivities, occasion details, or arrival preferences..."
+                  class="form-input resize-none"
+                ></textarea>
+              </div>
+
+              <div class="mt-8">
+                <button
+                  type="submit"
+                  id="submitBookingBtn"
+                  class="btn-teal w-full py-4 px-6 rounded-full text-sm sm:text-base font-semibold tracking-wide inline-flex items-center justify-center gap-3 cursor-pointer"
+                >
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.9 11.9 0 005.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.89 9.89 0 01-5.04-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.92 9.92 0 01-1.52-5.29c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.02 2.91a9.86 9.86 0 012.91 7.02c0 5.47-4.46 9.88-9.98 9.88zm5.44-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+                  </svg>
+                  <span>Confirm &amp; Send on WhatsApp</span>
+                </button>
+                <p class="text-[11px] text-inkmuted text-center mt-3">
+                  By booking, WhatsApp opens with your formatted appointment summary ready to send to <span class="text-tealbrand font-medium">+91 93429 36371</span>.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== REVIEWS / TESTIMONIALS SECTION ==================== -->
+    <section id="reviews" class="relative py-16 sm:py-24 lg:py-28 bg-blush border-t border-tealbrand/10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+          <div>
+            <p class="section-eyebrow">Google Reviews</p>
+            <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tealbrand-deep mt-3 leading-tight">
+              Loved in <span class="italic text-copper font-normal">Villapuram</span>
+            </h2>
+          </div>
+
+          <a
+            id="reviewsSummaryLink"
+            href="https://www.google.com/maps/place/SS+unisex+salon/data=!4m7!3m6!1s0x3b00c541f21d8225:0xa978a31fb091f5fc!8m2!3d9.8978608!4d78.1192509!16s%2Fg%2F11zxhjwzc2!19sChIJJYId8kHFADsR_PWRsB-jeKk?authuser=0&hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="light-glass-panel rounded-2xl px-6 py-4 inline-flex items-center gap-4 self-start md:self-auto hover:border-copper/50 transition-colors"
+          >
+            <div>
+              <p id="reviewsAvgRating" class="font-serif text-3xl text-tealbrand-deep leading-none">5.0</p>
+              <p class="text-[10px] uppercase tracking-[0.2em] text-inkmuted mt-1">Google Rating</p>
+            </div>
+            <div class="w-px h-10 bg-tealbrand/15"></div>
+            <div>
+              <div id="reviewsAvgStars" class="flex items-center gap-1 text-copper text-sm" aria-label="5.0 out of 5 stars">
+                &#9733;&#9733;&#9733;&#9733;&#9733;
+              </div>
+              <p id="reviewsTotalLabel" class="text-xs text-tealbrand font-medium mt-1">Loading Google reviews...</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Dynamically populated from catalog.json (+ optional liveFeedUrl) -->
+        <div id="reviewsContainer" class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-stretch">
+          <div class="lg:col-span-12 py-10 text-center text-sm text-inkmuted">Loading Google reviews...</div>
+        </div>
+
+        <div class="mt-10 flex flex-wrap items-center justify-center gap-4 reveal">
+          <a
+            id="viewAllReviewsLink"
+            href="https://www.google.com/maps/place/SS+unisex+salon/data=!4m7!3m6!1s0x3b00c541f21d8225:0xa978a31fb091f5fc!8m2!3d9.8978608!4d78.1192509!16s%2Fg%2F11zxhjwzc2!19sChIJJYId8kHFADsR_PWRsB-jeKk?authuser=0&hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-outline-teal inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-xs font-semibold"
+          >
+            <span id="viewAllReviewsText">Read All Reviews on Google</span>
+            <svg class="w-3.5 h-3.5 text-copper" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== LOCATION & FOOTER ==================== -->
+  <footer id="location" class="relative bg-tealbrand-deep text-silk pt-20 pb-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5 space-y-8 reveal">
+          <div>
+            <p class="section-eyebrow-light">Visit Us</p>
+            <div class="flex items-center gap-4 mt-3">
+              <span class="w-16 h-16 rounded-full overflow-hidden border border-copper-light/50 shadow-lg shrink-0 bg-black">
+                <img src="assets/logo.jpg" alt="SS Unisex Salon crest logo" class="w-full h-full object-cover scale-[1.04]" />
+              </span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-medium text-silk leading-tight">
+                SS Unisex <span class="italic text-copper-gradient font-normal">Salon</span>
+              </h2>
+            </div>
+            <div id="openStatusBadge" class="inline-flex items-center gap-2 mt-4 px-3 py-1 rounded-full text-xs font-medium border border-white/15 bg-white/8 text-silk/85">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span>Checking studio hours...</span>
+            </div>
+          </div>
+
+          <div class="space-y-5 text-sm">
+            <div class="flex items-start gap-4">
+              <span class="w-10 h-10 rounded-full border border-copper-light/35 bg-copper/15 text-copper-light flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </span>
+              <div>
+                <p class="text-xs uppercase tracking-[0.2em] text-silk/60">Address</p>
+                <p class="text-silk/95 mt-1 leading-relaxed">
+                  Aruppukottai Rd, Villapuram,<br />
+                  Madurai, Tamil Nadu 625012
+                </p>
+                <p class="text-xs text-silk/60 mt-1">Plus Code: V4X9+4P Villapuram, Tamil Nadu</p>
+                <a
+                  href="https://www.google.com/maps/place/SS+unisex+salon/data=!4m7!3m6!1s0x3b00c541f21d8225:0xa978a31fb091f5fc!8m2!3d9.8978608!4d78.1192509!16s%2Fg%2F11zxhjwzc2!19sChIJJYId8kHFADsR_PWRsB-jeKk?authuser=0&hl=en"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-xs text-copper-light hover:text-silk mt-2 transition-colors"
+                >
+                  <span>Open in Google Maps</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <span class="w-10 h-10 rounded-full border border-copper-light/35 bg-copper/15 text-copper-light flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
+                </svg>
+              </span>
+              <div>
+                <p class="text-xs uppercase tracking-[0.2em] text-silk/60">Opening Hours</p>
+                <p class="text-silk/95 mt-1">Mon &ndash; Sat: 8:00 AM &ndash; 10:00 PM</p>
+                <p class="text-silk/75 text-xs mt-0.5">Sunday: 8:30 AM &ndash; 10:00 PM</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <span class="w-10 h-10 rounded-full border border-copper-light/35 bg-copper/15 text-copper-light flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+              </span>
+              <div>
+                <p class="text-xs uppercase tracking-[0.2em] text-silk/60">Phone &amp; WhatsApp</p>
+                <a href="tel:+919342936371" class="block text-silk/95 hover:text-copper-light mt-1 transition-colors font-medium">
+                  +91 93429 36371
+                </a>
+                <a
+                  href="https://wa.me/919342936371?text=Hi%20SS%20Unisex%20Salon%2C%20I%20would%20like%20to%20enquire%20about%20services%20and%20slots."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-xs text-emerald-300 hover:text-emerald-200 mt-1 transition-colors"
+                >
+                  Message on WhatsApp &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="https://www.instagram.com/ss_unisex_salon_7653?gwpx=MTk3cmxlb25weGhkaA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram @ss_unisex_salon_7653" class="social-icon">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-icon">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.325 24h11.495v-9.294H9.691v-3.622h3.129V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/919342936371" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-icon">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.9 11.9 0 005.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.89 9.89 0 01-5.04-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.92 9.92 0 01-1.52-5.29c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.02 2.91a9.86 9.86 0 012.91 7.02c0 5.47-4.46 9.88-9.98 9.88zm5.44-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+            </a>
+            <a
+              href="https://www.google.com/maps/place/SS+unisex+salon/data=!4m7!3m6!1s0x3b00c541f21d8225:0xa978a31fb091f5fc!8m2!3d9.8978608!4d78.1192509!16s%2Fg%2F11zxhjwzc2!19sChIJJYId8kHFADsR_PWRsB-jeKk?authuser=0&hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Google Maps"
+              class="social-icon"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.instagram.com/ss_unisex_salon_7653?gwpx=MTk3cmxlb25weGhkaA=="
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-medium text-copper-light hover:text-silk ml-1 transition-colors"
+            >
+              @ss_unisex_salon_7653
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 reveal reveal-delay-1">
+          <div class="rounded-3xl overflow-hidden border border-copper-light/25 bg-white shadow-2xl">
+            <div class="flex items-center justify-between px-5 py-3.5 bg-tealbrand text-xs">
+              <span class="uppercase tracking-[0.2em] text-copper-light font-semibold">Find Us on the Map</span>
+              <span class="text-silk/75">Villapuram &bull; 625012</span>
+            </div>
+            <div class="relative w-full aspect-[16/10] sm:aspect-[16/9]">
+              <iframe
+                title="SS Unisex Salon location on Aruppukottai Road, Villapuram, Madurai"
+                src="https://maps.google.com/maps?q=9.8978608,78.1192509&z=17&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-14 sm:mt-16 pt-8 pb-16 sm:pb-0 sm:pr-20 border-t border-white/12 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-silk/65 text-center sm:text-left">
+        <p>&copy; <span id="currentYear">2026</span> SS Unisex Salon, Villapuram, Madurai. All rights reserved.</p>
+        <div class="flex items-center gap-6">
+          <a href="#services" class="hover:text-copper-light transition-colors">Services</a>
+          <a href="#gallery" class="hover:text-copper-light transition-colors">Lookbook</a>
+          <a href="#booking" class="hover:text-copper-light transition-colors">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP QUICK-CHAT BUTTON ==================== -->
+  <a
+    href="https://wa.me/919342936371?text=Hi%20SS%20Unisex%20Salon%2C%20I%27d%20like%20to%20enquire%20about%20an%20appointment."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with SS Unisex Salon on WhatsApp"
+    class="whatsapp-fab group"
+  >
+    <span class="whatsapp-fab-pulse" aria-hidden="true"></span>
+    <span class="whatsapp-fab-tooltip">Chat on WhatsApp</span>
+    <svg class="w-6 h-6 relative z-10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.9 11.9 0 005.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.89 9.89 0 01-5.04-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.92 9.92 0 01-1.52-5.29c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.02 2.91a9.86 9.86 0 012.91 7.02c0 5.47-4.46 9.88-9.98 9.88zm5.44-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== LOOKBOOK SPOTLIGHT MODAL ==================== -->
+  <div id="lightboxModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="relative max-w-2xl w-full mx-auto px-4 flex flex-col items-center">
+      <div class="w-full flex items-center justify-between mb-4 text-sm text-silk/85">
+        <span id="lightboxCounter" class="text-xs uppercase tracking-[0.22em] text-copper-light font-semibold">1 / 6</span>
+        <button
+          id="lightboxClose"
+          type="button"
+          class="w-10 h-10 rounded-full border border-white/25 bg-tealbrand-deep/80 text-silk hover:border-copper-light hover:text-copper-light flex items-center justify-center transition-colors"
+          aria-label="Close lookbook preview"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="relative w-full">
+        <button id="lightboxPrev" type="button" class="lightbox-nav left-2 sm:-left-5" aria-label="Previous look">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+        </button>
+
+        <div id="lightboxCard" class="rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-white text-ink">
+          <div id="lightboxVisual" class="relative p-8 sm:p-14 flex flex-col items-center justify-center text-center text-silk min-h-[220px] sm:min-h-[260px]"></div>
+          <div class="p-5 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span id="lightboxTag" class="text-[11px] uppercase tracking-[0.22em] text-copper-dark font-semibold"></span>
+              <h3 id="lightboxTitle" class="font-serif text-xl sm:text-2xl text-tealbrand-deep mt-1"></h3>
+              <p id="lightboxDesc" class="text-sm text-inkmuted mt-1.5 max-w-md"></p>
+            </div>
+            <button id="lightboxBookBtn" type="button" class="btn-teal px-6 py-3 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap cursor-pointer self-start sm:self-center">
+              Book This &rarr;
+            </button>
+          </div>
+        </div>
+
+        <button id="lightboxNext" type="button" class="lightbox-nav right-2 sm:-right-5" aria-label="Next look">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== BOOKING CONFIRMATION MODAL ==================== -->
+  <div id="confirmationModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <div class="bg-silk rounded-3xl border border-tealbrand/15 max-w-lg w-full mx-4 p-6 sm:p-8 shadow-2xl relative text-ink">
+      <button
+        id="confirmClose"
+        type="button"
+        class="absolute top-5 right-5 w-9 h-9 rounded-full border border-tealbrand/15 text-inkmuted hover:text-tealbrand hover:border-tealbrand/40 flex items-center justify-center transition-colors"
+        aria-label="Close confirmation dialog"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="w-14 h-14 rounded-full bg-tealbrand/10 border border-tealbrand/25 flex items-center justify-center text-tealbrand mb-5">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+
+      <p class="text-[11px] uppercase tracking-[0.24em] text-copper-dark font-semibold">Booking Ready</p>
+      <h3 id="confirmTitle" class="font-serif text-2xl sm:text-3xl text-tealbrand-deep mt-1">
+        Almost Confirmed!
+      </h3>
+      <p id="confirmPopupNotice" class="text-sm text-inkmuted mt-2 leading-relaxed">
+        We&rsquo;ve opened WhatsApp in a new tab with your appointment details. If your browser blocked the popup, tap the button below.
+      </p>
+
+      <div id="confirmSummaryBody" class="mt-5 rounded-2xl bg-white border border-tealbrand/10 p-4 space-y-2.5 text-sm"></div>
+
+      <div class="mt-6 flex flex-col gap-3">
+        <a
+          id="confirmWhatsAppLink"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-teal w-full py-3.5 px-5 rounded-full text-sm font-semibold tracking-wide inline-flex items-center justify-center gap-2.5"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.9 11.9 0 005.83 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.43zm-8.46 18.36h-.01a9.89 9.89 0 01-5.04-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.92 9.92 0 01-1.52-5.29c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.02 2.91a9.86 9.86 0 012.91 7.02c0 5.47-4.46 9.88-9.98 9.88zm5.44-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+          </svg>
+          <span>Send on WhatsApp</span>
+        </a>
+
+        <div class="grid grid-cols-2 gap-3">
+          <button
+            id="copyBookingBtn"
+            type="button"
+            class="btn-outline-teal py-2.5 px-4 rounded-full text-xs font-semibold inline-flex items-center justify-center gap-1.5"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2M8 16a2 2 0 002 2h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8z" />
+            </svg>
+            <span id="copyBookingLabel">Copy Details</span>
+          </button>
+          <button
+            id="confirmDoneBtn"
+            type="button"
+            class="py-2.5 px-4 rounded-full text-xs font-semibold border border-tealbrand/15 text-inkmuted hover:text-tealbrand hover:border-tealbrand/35 transition-colors"
+          >
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- jQuery 3.7.1 -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <!-- Application Script -->
+  <script src="script.js?v=10"></script>
+</body>
+</html>
